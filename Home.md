@@ -38,6 +38,7 @@
      (1)查看powershell 可执行权脚本权限
       
       `  Ps: C:\  get-ExecutionPolicy
+
             RemoteSigned 
       `
    
