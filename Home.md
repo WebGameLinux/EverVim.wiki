@@ -24,9 +24,9 @@
       
      (add by WebDwonLoad)
 
-      `     "Plug-vim 仅仅下载plug.vim 到 ~\.EverVim 文件夹中
+           "Plug-vim 仅仅下载plug.vim 到 ~\.EverVim 文件夹中
             source $evervim_root/plug.vim
-       `
+       
       
       (add by git clone)   
    
@@ -40,14 +40,16 @@
       `  Ps: C:\  get-ExecutionPolicy
             RemoteSigned 
       `
-    注释：科普 powershell 脚本执行权限
+   
+             注释：科普 powershell 脚本执行权限
              Restricted——默认的设置， 不允许任何script运行
              AllSigned——只能运行经过数字证书签名的script
              RemoteSigned——运行本地的script不需要数字签名，但是运行从网络上下载的script就必须要有数字签名
              Unrestricted——允许所有的script运行
     
    (2)如果查看了powershell 没有可以执行脚本的权限则需要自行设置 , 如果已经有可执行权限则可以跳过这步。
-      `   PS C:\Windows\system32> Set-ExecutionPolicy RemoteSigned
+      
+       `       PS C:\Windows\system32> Set-ExecutionPolicy RemoteSigned
 
                执行策略更改
                执行策略可以防止您执行不信任的脚本。更改执行策略可能会使您面临
@@ -56,6 +58,7 @@
      ` 
                
          如果报错(红色)：
+
          ` Set-ExecutionPolicy : 对注册表项
  “HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\PowerShell\1\ShellIds\Microsoft.PowerShell”的访问被拒绝。所在位置 行:1 字符:   20+ set-ExecutionPolicy <<<<  RemoteSigned+ CategoryInfo          : NotSpecified: (:) [Set-ExecutionPolicy], Unautho
  rizedAccessException+ FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.SetExecutionPolicyCommand `
@@ -70,7 +73,7 @@
      `PS C:\Windows\system32> cd ~\.EverVim`
      `PS C:\Users\chenyu\.EverVim> .\Boot-EverVim.ps1`
 
-    (有红色提示，说gui.vim ,init.vim 不存在 不用担心，脚本会自动处理)
+       (有红色提示，说gui.vim ,init.vim 不存在 不用担心，脚本会自动处理)
  
   (4) 打开 vim or  gvim or nvim-qt
       
