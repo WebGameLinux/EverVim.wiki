@@ -81,5 +81,5 @@
        Esc (命令模式)
        `：PlugInstall`
 
-  (5) 祝你成功！！！ 
+  (5) 重启vim or gvim or nvim-qt
     
