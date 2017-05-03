@@ -2,8 +2,11 @@
 ### window (win7 | win8 | wind10 )用户 注意
 
 1. 安装 vim | gvim | Neovim
+
      安装 git (如果有就不用下载了)
+
      需要ctags 制作索引的,下载ctags
+
      安装 make ,gcc ,g++ 如果你需要开发Clang ，或者使用其相关产品库
 
 2. 下载安装EverVim
