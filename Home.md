@@ -73,7 +73,8 @@
     (有红色提示，说gui.vim ,init.vim 不存在 不用担心，脚本会自动处理)
  
   (4) 打开 vim or  gvim or nvim-qt
-        Esc (命令模式)
+      
+       Esc (命令模式)
        `：PlugInstall`
 
   (5) 祝你成功！！！ 
